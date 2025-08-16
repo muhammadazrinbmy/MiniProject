@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facilities Booking</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('istockphoto-174901169-612x612.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            padding-top: 80px;
+            margin: 0;
+        }
+
+        h1 {
+            font-size: 36px;
+            color: white;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+            margin-bottom: 40px;
+        }
+
+        form {
+            background-color: rgba(255, 255, 255, 0.9);
+            display: inline-block;
+            text-align: left;
+            padding: 30px 40px;
+            border-radius: 10px;
+            font-size: 18px;
+        }
+
+        label, input, select {
+            display: block;
+            margin-bottom: 15px;
+            width: 100%;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        select {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        input[type="submit"] {
+            font-size: 16px;
+            padding: 10px 25px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+
+        .back-button {
+            margin-top: 20px;
+        }
+
+        .back-button input {
+            background-color: #6c757d;
+        }
+
+        .back-button input:hover {
+            background-color: #5a6268;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Facilities Booking Form</h1>
+
+    <form action="response.php" method="POST">
+        <label for="unit">Unit Number:</label>
+        <input type="text" id="unit" name="unit" required>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="contact">Contact Number:</label>
+        <input type="tel" id="contact" name="contact" required>
+
+        <label for="facility">Select Facility:</label>
+        <select id="facility" name="facility" required>
+            <option value="">-- Choose --</option>
+            <option value="Tennis Court">Tennis Court</option>
+            <option value="Swimming Pool">Swimming Pool</option>
+            <option value="Gym">Gym</option>
+            <option value="BBQ Pit">BBQ Pit</option>
+        </select>
+
+        <label for="date">Booking Date:</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="time">Time Slot:</label>
+        <select id="time" name="time" required>
+            <option value="">-- Choose --</option>
+            <option value="08:00 - 10:00">08:00 - 10:00</option>
+            <option value="10:00 - 12:00">10:00 - 12:00</option>
+            <option value="14:00 - 16:00">14:00 - 16:00</option>
+            <option value="16:00 - 18:00">16:00 - 18:00</option>
+        </select>
+
+        <input type="submit" value="Book Now">
+    </form>
+
+    <form class="back-button" action="index.html" method="get">
+        <input type="submit" value="Back">
+    </form>
+
+</body>
+</html>

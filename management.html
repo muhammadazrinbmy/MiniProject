@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Management Login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('istockphoto-174901169-612x612.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            padding-top: 100px;
+            margin: 0;
+            color: white;
+        }
+
+        h1 {
+            font-size: 36px;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+            margin-bottom: 30px;
+        }
+
+        form {
+            background-color: rgba(255, 255, 255, 0.95);
+            display: inline-block;
+            text-align: left;
+            padding: 30px 40px;
+            border-radius: 10px;
+            font-size: 18px;
+            color: black;
+        }
+
+        label, input {
+            display: block;
+            margin-bottom: 15px;
+            width: 100%;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        input[type="submit"] {
+            font-size: 16px;
+            padding: 10px 25px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+
+        .back-button {
+            margin-top: 20px;
+        }
+
+        .back-button input {
+            background-color: #6c757d;
+        }
+
+        .back-button input:hover {
+            background-color: #5a6268;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Management Login</h1>
+
+    <form action="login.php" method="POST">
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+
+        <input type="submit" value="Login">
+    </form>
+
+    <form class="back-button" action="index.html" method="get">
+        <input type="submit" value="Back to Home">
+    </form>
+
+</body>
+</html>
